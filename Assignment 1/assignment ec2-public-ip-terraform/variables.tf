@@ -1,4 +1,3 @@
-
 variable "aws_region" {
   description = "AWS region"
   type        = string
@@ -12,8 +11,9 @@ variable "instance_type" {
 }
 
 variable "key_name" {
-  description = "Existing AWS EC2 key pair name"
+  description = "Name of the new EC2 key pair Terraform creates (the .pem file gets this name too)"
   type        = string
+  default     = "atharva-ec2-key"
 }
 
 variable "ssh_cidr" {
@@ -29,5 +29,5 @@ variable "ssh_cidr" {
 variable "project_name" {
   description = "Project name"
   type        = string
-  default     = "terraform-ec2-assignment"
+  default     = "atharva-ec2-public-ip"
 }

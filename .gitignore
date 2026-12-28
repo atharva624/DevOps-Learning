@@ -1,6 +1,18 @@
-.terraform/
+# Terraform working files (provider binaries, state, plans)
+**/.terraform/
 *.tfstate
 *.tfstate.*
-*.pem
+tfplan
+*.tfplan
 crash.log
-terraform.tfvars
+crash.*.log
+
+# Variable values (may contain your IP / account-specific values)
+*.tfvars
+
+# Private keys
+*.pem
+
+# Local editor / tool settings
+.claude/
+.vscode/
